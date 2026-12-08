@@ -1,0 +1,27 @@
+[2026-04-08 18:57:57] Source: File: test_subject.jpg | Disease: Healthy | Confidence: 54.2% | Health Score: 72.4
+[2026-04-08 19:01:32] Source: File: test_subject.jpg | Disease: Healthy | Confidence: 54.2% | Health Score: 72.4
+[2026-04-08 19:02:18] Source: File: test_subject.jpg | Disease: Healthy | Confidence: 54.2% | Health Score: 72.4
+[2026-04-08 19:06:17] Source: File: test_subject.jpg | Disease: Healthy | Confidence: 54.2% | Health Score: 72.4
+[2026-04-08 19:06:41] Source: File: test_subject.jpg | Disease: Healthy | Confidence: 54.2% | Health Score: 72.4
+[2026-04-08 19:09:20] Source: File: test_subject.jpg | Disease: Healthy | Confidence: 54.2% | Health Score: 72.4
+[2026-04-08 19:10:06] Source: File: test_subject.jpg | Disease: Healthy | Confidence: 54.2% | Health Score: 72.4
+[2026-04-08 19:10:34] Source: File: test_subject.jpg | Disease: Healthy | Confidence: 54.2% | Health Score: 72.4
+[2026-04-08 19:12:55] Source: File: test_subject.jpg | Disease: Healthy | Confidence: 54.2% | Health Score: 72.4
+[2026-04-08 19:14:16] Source: File: iStock-947287088.jpg | Disease: Healthy | Confidence: 55.0% | Health Score: 86.0
+[2026-04-08 19:20:20] Source: File: iStock-947287088.jpg | Disease: Healthy | Confidence: 55.0% | Health Score: 86.0
+[2026-04-08 19:20:44] Source: File: iStock-947287088.jpg | Disease: Healthy | Confidence: 55.0% | Health Score: 86.0
+[2026-04-08 19:25:07] Source: File: iStock-947287088.jpg | Disease: Healthy | Confidence: 55.0% | Health Score: 86.0
+[2026-04-08 19:27:55] Source: File: iStock-947287088.jpg | Disease: Healthy | Confidence: 55.0% | Health Score: 86.0
+[2026-04-08 19:53:08] Source: File: test_subject.jpg | Disease: Healthy | Confidence: 54.2% | Health Score: 72.4
+[2026-04-08 19:53:29] Source: File: test_subject.jpg | Disease: Healthy | Confidence: 54.2% | Health Score: 72.4
+[2026-04-08 19:56:42] Source: File: test_subject.jpg | Disease: Healthy | Confidence: 54.2% | Health Score: 72.4
+[2026-04-08 19:56:56] Source: File: test_subject.jpg | Disease: Healthy | Confidence: 54.2% | Health Score: 72.4
+[2026-04-08 20:00:12] Source: File: test_subject.jpg | Disease: Healthy | Confidence: 54.2% | Health Score: 72.4
+[2026-04-08 20:00:28] Source: File: test_subject.jpg | Disease: Healthy | Confidence: 54.2% | Health Score: 72.4
+[2026-04-08 20:02:47] Source: File: test_subject.jpg | Disease: Healthy | Confidence: 54.2% | Health Score: 72.4
+[2026-04-08 20:24:35] Source: File: test_subject.jpg | Disease: Healthy | Confidence: 54.2% | Health Score: 72.4
+[2026-04-08 20:28:22] Source: File: test_subject.jpg | Disease: Healthy | Confidence: 54.2% | Health Score: 72.4
+[2026-04-08 20:34:18] Source: File: test_subject.jpg | Disease: Healthy | Confidence: 54.2% | Health Score: 72.4
+[2026-04-08 20:34:41] Source: File: test_subject.jpg | Disease: Healthy | Confidence: 54.2% | Health Score: 72.4
+[2026-04-08 20:40:07] Source: Camera | Disease: Healthy | Confidence: 55.0% | Health Score: 61.4
+[2026-04-08 20:56:07] Source: File: test_subject.jpg | Disease: Healthy | Confidence: 54.2% | Health Score: 72.4

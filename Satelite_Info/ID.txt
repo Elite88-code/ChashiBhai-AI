@@ -1,0 +1,4 @@
+nodal-buckeye-499110-k1
+
+
+pip install earthengine-api geemap rasterio numpy matplotlib

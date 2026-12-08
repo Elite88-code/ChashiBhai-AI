@@ -1,0 +1,22 @@
+# AI Plant Health Detector - Requirements
+# Compatible with both Linux and Windows
+
+opencv-python
+grad-cam
+numpy
+Pillow
+requests
+google-genai
+rasterio
+earthengine-api
+geemap
+matplotlib
+
+# TensorFlow Lite runtime (works on both platforms)
+# For Windows: pip install tflite-runtime
+# For Linux: pip install tflite-runtime
+tensorflow-cpu
+ultralytics
+
+# Mistral AI SDK for chatbot backend
+mistralai

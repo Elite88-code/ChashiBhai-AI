@@ -1,0 +1,539 @@
+[2026-04-08 18:34:17] [INFO] Using TensorFlow (full version)
+[2026-04-08 18:34:17] [ERROR] Model not found at: /home/nightcipher/Documents/AI_Plant_Health_Detector/models/plant_disease_model.tflite
+[2026-04-08 18:34:17] [ERROR] Please place your .tflite file in the 'models' folder
+[2026-04-08 18:40:29] [INFO] Using TensorFlow (full version)
+[2026-04-08 18:40:29] [INFO] Loading model from: /home/nightcipher/Documents/AI_Plant_Health_Detector/models/plant_disease_model.tflite
+[2026-04-08 18:40:29] [INFO] Input shape: [  1 224 224   3]
+[2026-04-08 18:40:29] [INFO] Output shape: [1 3]
+[2026-04-08 18:40:29] [INFO] Model loaded successfully!
+[2026-04-08 18:41:00] [ERROR] File dialog error: No module named 'tkinter'
+[2026-04-08 18:41:30] [INFO] Camera released
+[2026-04-08 18:48:11] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Documents/AI_Plant_Health_Detector/models/plant_disease_model.tflite
+[2026-04-08 18:48:11] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-04-08 18:48:11] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-04-08 18:48:11] [INFO] Model size: 3.86 MB
+[2026-04-08 18:48:11] [INFO] Model load time: 0.01 seconds
+[2026-04-08 18:48:25] [ERROR] File dialog error: No module named 'tkinter'
+[2026-04-08 18:49:39] [INFO] Camera released
+[2026-04-08 18:52:37] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Documents/AI_Plant_Health_Detector/models/plant_disease_model.tflite
+[2026-04-08 18:52:37] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-04-08 18:52:37] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-04-08 18:52:37] [INFO] Model size: 3.86 MB
+[2026-04-08 18:52:37] [INFO] Model load time: 0.01 seconds
+[2026-04-08 18:53:00] [INFO] Camera released
+[2026-04-08 18:56:26] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Documents/AI_Plant_Health_Detector/models/plant_disease_model.tflite
+[2026-04-08 18:56:26] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-04-08 18:56:26] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-04-08 18:56:26] [INFO] Model size: 3.86 MB
+[2026-04-08 18:56:26] [INFO] Model load time: 0.01 seconds
+[2026-04-08 18:57:57] [INFO] MobileNetV3 Prediction: Class=0, Confidence=54.2%, Time=0.014s
+[2026-04-08 18:57:57] [INFO] Source: File: test_subject.jpg | Disease: Healthy | Confidence: 54.2% | Health Score: 72.4
+[2026-04-08 18:58:02] [ERROR] Unexpected error: 0
+[2026-04-08 19:01:21] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Documents/AI_Plant_Health_Detector/models/plant_disease_model.tflite
+[2026-04-08 19:01:21] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-04-08 19:01:21] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-04-08 19:01:21] [INFO] Model size: 3.86 MB
+[2026-04-08 19:01:21] [INFO] Model load time: 0.01 seconds
+[2026-04-08 19:01:32] [INFO] MobileNetV3 Prediction: Class=0, Confidence=54.2%, Time=0.010s
+[2026-04-08 19:01:32] [INFO] Source: File: test_subject.jpg | Disease: Healthy | Confidence: 54.2% | Health Score: 72.4
+[2026-04-08 19:02:18] [INFO] MobileNetV3 Prediction: Class=0, Confidence=54.2%, Time=0.010s
+[2026-04-08 19:02:18] [INFO] Source: File: test_subject.jpg | Disease: Healthy | Confidence: 54.2% | Health Score: 72.4
+[2026-04-08 19:05:59] [INFO] Camera released
+[2026-04-08 19:06:07] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Documents/AI_Plant_Health_Detector/models/plant_disease_model.tflite
+[2026-04-08 19:06:07] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-04-08 19:06:07] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-04-08 19:06:07] [INFO] Model size: 3.86 MB
+[2026-04-08 19:06:07] [INFO] Model load time: 0.01 seconds
+[2026-04-08 19:06:17] [INFO] MobileNetV3 Prediction: Class=0, Confidence=54.2%, Time=0.009s
+[2026-04-08 19:06:17] [INFO] Source: File: test_subject.jpg | Disease: Healthy | Confidence: 54.2% | Health Score: 72.4
+[2026-04-08 19:06:41] [INFO] MobileNetV3 Prediction: Class=0, Confidence=54.2%, Time=0.013s
+[2026-04-08 19:06:41] [INFO] Source: File: test_subject.jpg | Disease: Healthy | Confidence: 54.2% | Health Score: 72.4
+[2026-04-08 19:09:14] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Documents/AI_Plant_Health_Detector/models/plant_disease_model.tflite
+[2026-04-08 19:09:15] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-04-08 19:09:15] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-04-08 19:09:15] [INFO] Model size: 3.86 MB
+[2026-04-08 19:09:15] [INFO] Model load time: 0.01 seconds
+[2026-04-08 19:09:19] [INFO] MobileNetV3 Prediction: Class=0, Confidence=54.2%, Time=0.007s
+[2026-04-08 19:09:20] [INFO] Source: File: test_subject.jpg | Disease: Healthy | Confidence: 54.2% | Health Score: 72.4
+[2026-04-08 19:09:29] [INFO] Camera released
+[2026-04-08 19:09:41] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Documents/AI_Plant_Health_Detector/models/plant_disease_model.tflite
+[2026-04-08 19:09:41] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-04-08 19:09:41] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-04-08 19:09:41] [INFO] Model size: 3.86 MB
+[2026-04-08 19:09:41] [INFO] Model load time: 0.01 seconds
+[2026-04-08 19:09:53] [INFO] Camera released
+[2026-04-08 19:09:57] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Documents/AI_Plant_Health_Detector/models/plant_disease_model.tflite
+[2026-04-08 19:09:57] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-04-08 19:09:57] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-04-08 19:09:57] [INFO] Model size: 3.86 MB
+[2026-04-08 19:09:57] [INFO] Model load time: 0.01 seconds
+[2026-04-08 19:10:06] [INFO] MobileNetV3 Prediction: Class=0, Confidence=54.2%, Time=0.013s
+[2026-04-08 19:10:06] [INFO] Source: File: test_subject.jpg | Disease: Healthy | Confidence: 54.2% | Health Score: 72.4
+[2026-04-08 19:10:34] [INFO] MobileNetV3 Prediction: Class=0, Confidence=54.2%, Time=0.010s
+[2026-04-08 19:10:34] [INFO] Source: File: test_subject.jpg | Disease: Healthy | Confidence: 54.2% | Health Score: 72.4
+[2026-04-08 19:11:23] [INFO] Camera released
+[2026-04-08 19:12:41] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Documents/AI_Plant_Health_Detector/models/plant_disease_model.tflite
+[2026-04-08 19:12:41] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-04-08 19:12:41] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-04-08 19:12:41] [INFO] Model size: 3.86 MB
+[2026-04-08 19:12:41] [INFO] Model load time: 0.01 seconds
+[2026-04-08 19:12:55] [INFO] MobileNetV3 Prediction: Class=0, Confidence=54.2%, Time=0.014s
+[2026-04-08 19:12:55] [INFO] Source: File: test_subject.jpg | Disease: Healthy | Confidence: 54.2% | Health Score: 72.4
+[2026-04-08 19:14:16] [INFO] MobileNetV3 Prediction: Class=0, Confidence=55.0%, Time=0.005s
+[2026-04-08 19:14:16] [INFO] Source: File: iStock-947287088.jpg | Disease: Healthy | Confidence: 55.0% | Health Score: 86.0
+[2026-04-08 19:20:03] [INFO] Camera released
+[2026-04-08 19:20:09] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Documents/AI_Plant_Health_Detector/models/plant_disease_model.tflite
+[2026-04-08 19:20:09] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-04-08 19:20:09] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-04-08 19:20:09] [INFO] Model size: 3.86 MB
+[2026-04-08 19:20:09] [INFO] Model load time: 0.01 seconds
+[2026-04-08 19:20:20] [INFO] MobileNetV3 Prediction: Class=0, Confidence=55.0%, Time=0.008s
+[2026-04-08 19:20:20] [INFO] Source: File: iStock-947287088.jpg | Disease: Healthy | Confidence: 55.0% | Health Score: 86.0
+[2026-04-08 19:20:44] [INFO] MobileNetV3 Prediction: Class=0, Confidence=55.0%, Time=0.010s
+[2026-04-08 19:20:44] [INFO] Source: File: iStock-947287088.jpg | Disease: Healthy | Confidence: 55.0% | Health Score: 86.0
+[2026-04-08 19:24:50] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Documents/AI_Plant_Health_Detector/models/plant_disease_model.tflite
+[2026-04-08 19:24:50] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-04-08 19:24:50] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-04-08 19:24:50] [INFO] Model size: 3.86 MB
+[2026-04-08 19:24:50] [INFO] Model load time: 0.01 seconds
+[2026-04-08 19:25:06] [INFO] MobileNetV3 Prediction: Class=0, Confidence=55.0%, Time=0.009s
+[2026-04-08 19:25:07] [INFO] Source: File: iStock-947287088.jpg | Disease: Healthy | Confidence: 55.0% | Health Score: 86.0
+[2026-04-08 19:27:42] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Documents/AI_Plant_Health_Detector/models/plant_disease_model.tflite
+[2026-04-08 19:27:42] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-04-08 19:27:42] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-04-08 19:27:42] [INFO] Model size: 3.86 MB
+[2026-04-08 19:27:42] [INFO] Model load time: 0.01 seconds
+[2026-04-08 19:27:54] [INFO] MobileNetV3 Prediction: Class=0, Confidence=55.0%, Time=0.022s
+[2026-04-08 19:27:55] [INFO] Source: File: iStock-947287088.jpg | Disease: Healthy | Confidence: 55.0% | Health Score: 86.0
+[2026-04-08 19:30:25] [INFO] Camera released
+[2026-04-08 19:36:37] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Documents/AI_Plant_Health_Detector/models/plant_disease_model.tflite
+[2026-04-08 19:36:37] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-04-08 19:36:37] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-04-08 19:36:37] [INFO] Model size: 3.86 MB
+[2026-04-08 19:36:37] [INFO] Model load time: 0.01 seconds
+[2026-04-08 19:42:51] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Documents/AI_Plant_Health_Detector/models/plant_disease_model.tflite
+[2026-04-08 19:42:51] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-04-08 19:42:51] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-04-08 19:42:51] [INFO] Model size: 3.86 MB
+[2026-04-08 19:42:51] [INFO] Model load time: 0.01 seconds
+[2026-04-08 19:42:58] [INFO] Camera released
+[2026-04-08 19:43:07] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Documents/AI_Plant_Health_Detector/models/plant_disease_model.tflite
+[2026-04-08 19:43:07] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-04-08 19:43:07] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-04-08 19:43:07] [INFO] Model size: 3.86 MB
+[2026-04-08 19:43:07] [INFO] Model load time: 0.01 seconds
+[2026-04-08 19:49:36] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Documents/AI_Plant_Health_Detector/models/plant_disease_model.tflite
+[2026-04-08 19:49:36] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-04-08 19:49:36] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-04-08 19:49:36] [INFO] Model size: 3.86 MB
+[2026-04-08 19:49:36] [INFO] Model load time: 0.01 seconds
+[2026-04-08 19:53:01] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Documents/AI_Plant_Health_Detector/models/plant_disease_model.tflite
+[2026-04-08 19:53:01] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-04-08 19:53:01] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-04-08 19:53:01] [INFO] Model size: 3.86 MB
+[2026-04-08 19:53:01] [INFO] Model load time: 0.01 seconds
+[2026-04-08 19:53:08] [INFO] MobileNetV3 Prediction: Class=0, Confidence=54.2%, Time=0.010s
+[2026-04-08 19:53:08] [INFO] Source: File: test_subject.jpg | Disease: Healthy | Confidence: 54.2% | Health Score: 72.4
+[2026-04-08 19:53:28] [INFO] MobileNetV3 Prediction: Class=0, Confidence=54.2%, Time=0.013s
+[2026-04-08 19:53:29] [INFO] Source: File: test_subject.jpg | Disease: Healthy | Confidence: 54.2% | Health Score: 72.4
+[2026-04-08 19:56:31] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Documents/AI_Plant_Health_Detector/models/plant_disease_model.tflite
+[2026-04-08 19:56:31] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-04-08 19:56:31] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-04-08 19:56:31] [INFO] Model size: 3.86 MB
+[2026-04-08 19:56:31] [INFO] Model load time: 0.01 seconds
+[2026-04-08 19:56:41] [INFO] MobileNetV3 Prediction: Class=0, Confidence=54.2%, Time=0.008s
+[2026-04-08 19:56:42] [INFO] Source: File: test_subject.jpg | Disease: Healthy | Confidence: 54.2% | Health Score: 72.4
+[2026-04-08 19:56:56] [INFO] MobileNetV3 Prediction: Class=0, Confidence=54.2%, Time=0.011s
+[2026-04-08 19:56:56] [INFO] Source: File: test_subject.jpg | Disease: Healthy | Confidence: 54.2% | Health Score: 72.4
+[2026-04-08 20:00:06] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Documents/AI_Plant_Health_Detector/models/plant_disease_model.tflite
+[2026-04-08 20:00:06] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-04-08 20:00:06] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-04-08 20:00:06] [INFO] Model size: 3.86 MB
+[2026-04-08 20:00:06] [INFO] Model load time: 0.01 seconds
+[2026-04-08 20:00:12] [INFO] MobileNetV3 Prediction: Class=0, Confidence=54.2%, Time=0.007s
+[2026-04-08 20:00:12] [INFO] Source: File: test_subject.jpg | Disease: Healthy | Confidence: 54.2% | Health Score: 72.4
+[2026-04-08 20:00:28] [INFO] MobileNetV3 Prediction: Class=0, Confidence=54.2%, Time=0.017s
+[2026-04-08 20:00:28] [INFO] Source: File: test_subject.jpg | Disease: Healthy | Confidence: 54.2% | Health Score: 72.4
+[2026-04-08 20:02:39] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Documents/AI_Plant_Health_Detector/models/plant_disease_model.tflite
+[2026-04-08 20:02:39] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-04-08 20:02:39] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-04-08 20:02:39] [INFO] Model size: 3.86 MB
+[2026-04-08 20:02:39] [INFO] Model load time: 0.01 seconds
+[2026-04-08 20:02:47] [INFO] MobileNetV3 Prediction: Class=0, Confidence=54.2%, Time=0.008s
+[2026-04-08 20:02:47] [INFO] Source: File: test_subject.jpg | Disease: Healthy | Confidence: 54.2% | Health Score: 72.4
+[2026-04-08 20:03:38] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Documents/AI_Plant_Health_Detector/models/plant_disease_model.tflite
+[2026-04-08 20:03:38] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-04-08 20:03:38] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-04-08 20:03:38] [INFO] Model size: 3.86 MB
+[2026-04-08 20:03:38] [INFO] Model load time: 0.01 seconds
+[2026-04-08 20:08:37] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Documents/AI_Plant_Health_Detector/models/plant_disease_model.tflite
+[2026-04-08 20:08:37] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-04-08 20:08:37] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-04-08 20:08:37] [INFO] Model size: 3.86 MB
+[2026-04-08 20:08:37] [INFO] Model load time: 0.01 seconds
+[2026-04-08 20:10:49] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Documents/AI_Plant_Health_Detector/models/plant_disease_model.tflite
+[2026-04-08 20:10:49] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-04-08 20:10:49] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-04-08 20:10:49] [INFO] Model size: 3.86 MB
+[2026-04-08 20:10:49] [INFO] Model load time: 0.01 seconds
+[2026-04-08 20:18:33] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Documents/AI_Plant_Health_Detector/models/plant_disease_model.tflite
+[2026-04-08 20:18:33] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-04-08 20:18:33] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-04-08 20:18:33] [INFO] Model size: 3.86 MB
+[2026-04-08 20:18:33] [INFO] Model load time: 0.01 seconds
+[2026-04-08 20:18:49] [INFO] MobileNetV3 Prediction: Class=0, Confidence=54.2%, Time=0.006s
+[2026-04-08 20:20:30] [INFO] MobileNetV3 Prediction: Class=0, Confidence=55.0%, Time=0.005s
+[2026-04-08 20:24:22] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Documents/AI_Plant_Health_Detector/models/plant_disease_model.tflite
+[2026-04-08 20:24:22] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-04-08 20:24:22] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-04-08 20:24:22] [INFO] Model size: 3.86 MB
+[2026-04-08 20:24:22] [INFO] Model load time: 0.01 seconds
+[2026-04-08 20:24:35] [INFO] MobileNetV3 Prediction: Class=0, Confidence=54.2%, Time=0.011s
+[2026-04-08 20:24:35] [INFO] Source: File: test_subject.jpg | Disease: Healthy | Confidence: 54.2% | Health Score: 72.4
+[2026-04-08 20:28:15] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Documents/AI_Plant_Health_Detector/models/plant_disease_model.tflite
+[2026-04-08 20:28:15] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-04-08 20:28:15] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-04-08 20:28:15] [INFO] Model size: 3.86 MB
+[2026-04-08 20:28:15] [INFO] Model load time: 0.01 seconds
+[2026-04-08 20:28:22] [INFO] MobileNetV3 Prediction: Class=0, Confidence=54.2%, Time=0.015s
+[2026-04-08 20:28:22] [INFO] Source: File: test_subject.jpg | Disease: Healthy | Confidence: 54.2% | Health Score: 72.4
+[2026-04-08 20:33:51] [INFO] Camera released
+[2026-04-08 20:34:02] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Documents/AI_Plant_Health_Detector/models/plant_disease_model.tflite
+[2026-04-08 20:34:02] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-04-08 20:34:02] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-04-08 20:34:02] [INFO] Model size: 3.86 MB
+[2026-04-08 20:34:02] [INFO] Model load time: 0.01 seconds
+[2026-04-08 20:34:11] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Documents/AI_Plant_Health_Detector/models/plant_disease_model.tflite
+[2026-04-08 20:34:11] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-04-08 20:34:11] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-04-08 20:34:11] [INFO] Model size: 3.86 MB
+[2026-04-08 20:34:11] [INFO] Model load time: 0.01 seconds
+[2026-04-08 20:34:17] [INFO] MobileNetV3 Prediction: Class=0, Confidence=54.2%, Time=0.010s
+[2026-04-08 20:34:18] [INFO] Source: File: test_subject.jpg | Disease: Healthy | Confidence: 54.2% | Health Score: 72.4
+[2026-04-08 20:34:41] [INFO] MobileNetV3 Prediction: Class=0, Confidence=54.2%, Time=0.024s
+[2026-04-08 20:34:41] [INFO] Source: File: test_subject.jpg | Disease: Healthy | Confidence: 54.2% | Health Score: 72.4
+[2026-04-08 20:39:03] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Documents/AI_Plant_Health_Detector/models/plant_disease_model.tflite
+[2026-04-08 20:39:03] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-04-08 20:39:03] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-04-08 20:39:03] [INFO] Model size: 3.86 MB
+[2026-04-08 20:39:03] [INFO] Model load time: 0.08 seconds
+[2026-04-08 20:39:27] [INFO] MobileNetV3 Prediction: Class=0, Confidence=55.1%, Time=0.014s
+[2026-04-08 20:39:49] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Documents/AI_Plant_Health_Detector/models/plant_disease_model.tflite
+[2026-04-08 20:39:49] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-04-08 20:39:49] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-04-08 20:39:49] [INFO] Model size: 3.86 MB
+[2026-04-08 20:39:49] [INFO] Model load time: 0.01 seconds
+[2026-04-08 20:39:58] [INFO] Camera opened successfully
+[2026-04-08 20:40:07] [INFO] Image captured from preview
+[2026-04-08 20:40:07] [INFO] MobileNetV3 Prediction: Class=0, Confidence=55.0%, Time=0.006s
+[2026-04-08 20:40:07] [INFO] Source: Camera | Disease: Healthy | Confidence: 55.0% | Health Score: 61.4
+[2026-04-08 20:40:32] [INFO] Camera released
+[2026-04-08 20:49:01] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Documents/AI_Plant_Health_Detector/models/plant_disease_model.tflite
+[2026-04-08 20:49:01] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-04-08 20:49:01] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-04-08 20:49:01] [INFO] Model size: 3.86 MB
+[2026-04-08 20:49:01] [INFO] Model load time: 0.01 seconds
+[2026-04-08 20:49:26] [INFO] MobileNetV3 Prediction: Class=0, Confidence=54.2%, Time=0.006s
+[2026-04-08 20:52:08] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Documents/AI_Plant_Health_Detector/models/plant_disease_model.tflite
+[2026-04-08 20:52:08] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-04-08 20:52:08] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-04-08 20:52:08] [INFO] Model size: 3.86 MB
+[2026-04-08 20:52:08] [INFO] Model load time: 0.01 seconds
+[2026-04-08 20:52:24] [INFO] MobileNetV3 Prediction: Class=0, Confidence=55.0%, Time=0.008s
+[2026-04-08 20:55:58] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Documents/AI_Plant_Health_Detector/models/plant_disease_model.tflite
+[2026-04-08 20:55:58] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-04-08 20:55:58] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-04-08 20:55:58] [INFO] Model size: 3.86 MB
+[2026-04-08 20:55:58] [INFO] Model load time: 0.02 seconds
+[2026-04-08 20:56:07] [INFO] MobileNetV3 Prediction: Class=0, Confidence=54.2%, Time=0.014s
+[2026-04-08 20:56:07] [INFO] Source: File: test_subject.jpg | Disease: Healthy | Confidence: 54.2% | Health Score: 72.4
+[2026-04-09 23:09:51] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Documents/old_project/models/densenet121_model.tflite
+[2026-04-09 23:09:51] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-04-09 23:09:51] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-04-09 23:09:51] [INFO] Model size: 7.35 MB
+[2026-04-09 23:09:51] [INFO] Model load time: 0.04 seconds
+[2026-04-09 23:10:05] [INFO] MobileNetV3 Prediction: Class=2, Confidence=67.8%, Time=0.140s
+[2026-04-09 23:10:39] [INFO] MobileNetV3 Prediction: Class=2, Confidence=74.7%, Time=0.124s
+[2026-04-09 23:10:42] [INFO] MobileNetV3 Prediction: Class=2, Confidence=74.7%, Time=0.125s
+[2026-04-09 23:10:47] [INFO] MobileNetV3 Prediction: Class=1, Confidence=52.4%, Time=0.142s
+[2026-04-09 23:14:30] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Documents/old_project/models/densenet121_model.tflite
+[2026-04-09 23:14:31] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-04-09 23:14:31] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-04-09 23:14:31] [INFO] Model size: 7.35 MB
+[2026-04-09 23:14:31] [INFO] Model load time: 0.04 seconds
+[2026-04-09 23:14:31] [INFO] MobileNetV3 Prediction: Class=2, Confidence=67.8%, Time=0.210s
+[2026-04-09 23:19:57] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Documents/old_project/models/densenet121_model.tflite
+[2026-04-09 23:19:57] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-04-09 23:19:57] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-04-09 23:19:57] [INFO] Model size: 7.35 MB
+[2026-04-09 23:19:57] [INFO] Model load time: 0.06 seconds
+[2026-04-09 23:20:10] [INFO] MobileNetV3 Prediction: Class=2, Confidence=74.7%, Time=0.133s
+[2026-04-09 23:21:09] [INFO] MobileNetV3 Prediction: Class=2, Confidence=74.8%, Time=0.139s
+[2026-04-09 23:21:11] [INFO] MobileNetV3 Prediction: Class=2, Confidence=74.8%, Time=0.140s
+[2026-04-09 23:24:59] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Documents/old_project/models/densenet121_model.tflite
+[2026-04-09 23:24:59] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-04-09 23:24:59] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-04-09 23:24:59] [INFO] Model size: 7.35 MB
+[2026-04-09 23:24:59] [INFO] Model load time: 0.04 seconds
+[2026-04-09 23:24:59] [INFO] MobileNetV3 Prediction: Class=2, Confidence=67.8%, Time=0.299s
+[2026-04-09 23:24:59] [INFO] MobileNetV3 Prediction: Class=2, Confidence=74.7%, Time=0.149s
+[2026-04-09 23:24:59] [INFO] MobileNetV3 Prediction: Class=1, Confidence=52.4%, Time=0.151s
+[2026-04-09 23:31:59] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Documents/old_project/models/densenet121_model.tflite
+[2026-04-09 23:31:59] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-04-09 23:31:59] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-04-09 23:31:59] [INFO] Model size: 7.35 MB
+[2026-04-09 23:31:59] [INFO] Model load time: 0.04 seconds
+[2026-04-09 23:31:59] [INFO] MobileNetV3 Prediction: Class=0, Confidence=47.6%, Time=0.194s
+[2026-04-09 23:32:31] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Documents/old_project/models/densenet121_model.tflite
+[2026-04-09 23:32:31] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-04-09 23:32:31] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-04-09 23:32:31] [INFO] Model size: 7.35 MB
+[2026-04-09 23:32:31] [INFO] Model load time: 0.04 seconds
+[2026-04-09 23:32:41] [INFO] MobileNetV3 Prediction: Class=2, Confidence=74.7%, Time=0.124s
+[2026-04-09 23:32:50] [INFO] MobileNetV3 Prediction: Class=2, Confidence=67.8%, Time=0.125s
+[2026-04-09 23:33:02] [INFO] MobileNetV3 Prediction: Class=0, Confidence=47.6%, Time=0.128s
+[2026-04-09 23:33:17] [INFO] MobileNetV3 Prediction: Class=2, Confidence=74.8%, Time=0.130s
+[2026-04-09 23:33:39] [INFO] MobileNetV3 Prediction: Class=2, Confidence=74.8%, Time=0.133s
+[2026-04-09 23:33:47] [INFO] MobileNetV3 Prediction: Class=0, Confidence=47.6%, Time=0.139s
+[2026-04-09 23:33:56] [INFO] MobileNetV3 Prediction: Class=2, Confidence=67.8%, Time=0.127s
+[2026-04-09 23:34:08] [INFO] MobileNetV3 Prediction: Class=2, Confidence=74.7%, Time=0.124s
+[2026-04-09 23:35:00] [INFO] MobileNetV3 Prediction: Class=2, Confidence=74.7%, Time=0.124s
+[2026-04-09 23:35:09] [INFO] MobileNetV3 Prediction: Class=2, Confidence=74.8%, Time=0.127s
+[2026-04-09 23:37:07] [INFO] MobileNetV3 Prediction: Class=2, Confidence=74.8%, Time=0.134s
+[2026-04-09 23:37:08] [INFO] MobileNetV3 Prediction: Class=2, Confidence=74.8%, Time=0.128s
+[2026-04-09 23:37:15] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Documents/old_project/models/densenet121_model.tflite
+[2026-04-09 23:37:15] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-04-09 23:37:15] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-04-09 23:37:15] [INFO] Model size: 7.35 MB
+[2026-04-09 23:37:15] [INFO] Model load time: 0.04 seconds
+[2026-04-09 23:37:26] [INFO] MobileNetV3 Prediction: Class=2, Confidence=74.8%, Time=0.141s
+[2026-04-09 23:37:39] [INFO] MobileNetV3 Prediction: Class=2, Confidence=67.8%, Time=0.123s
+[2026-04-09 23:37:48] [INFO] MobileNetV3 Prediction: Class=2, Confidence=74.7%, Time=0.124s
+[2026-04-09 23:38:33] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Documents/old_project/models/densenet121_model.tflite
+[2026-04-09 23:38:33] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-04-09 23:38:33] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-04-09 23:38:33] [INFO] Model size: 7.35 MB
+[2026-04-09 23:38:33] [INFO] Model load time: 0.05 seconds
+[2026-04-09 23:39:00] [INFO] MobileNetV3 Prediction: Class=2, Confidence=47.9%, Time=0.127s
+[2026-04-09 23:43:42] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Documents/old_project/models/densenet121_model.tflite
+[2026-04-09 23:43:42] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-04-09 23:43:42] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-04-09 23:43:42] [INFO] Model size: 7.35 MB
+[2026-04-09 23:43:42] [INFO] Model load time: 0.05 seconds
+[2026-04-09 23:43:52] [INFO] MobileNetV3 Prediction: Class=2, Confidence=74.7%, Time=0.129s
+[2026-04-09 23:44:19] [INFO] MobileNetV3 Prediction: Class=2, Confidence=47.9%, Time=0.126s
+[2026-04-09 23:44:35] [INFO] MobileNetV3 Prediction: Class=2, Confidence=74.8%, Time=0.132s
+[2026-04-09 23:44:42] [INFO] MobileNetV3 Prediction: Class=2, Confidence=67.8%, Time=0.132s
+[2026-04-09 23:44:53] [INFO] MobileNetV3 Prediction: Class=1, Confidence=52.4%, Time=0.139s
+[2026-04-09 23:46:40] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Documents/old_project/models/densenet121_model.tflite
+[2026-04-09 23:46:40] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-04-09 23:46:40] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-04-09 23:46:40] [INFO] Model size: 7.35 MB
+[2026-04-09 23:46:40] [INFO] Model load time: 0.04 seconds
+[2026-04-09 23:46:49] [INFO] MobileNetV3 Prediction: Class=2, Confidence=74.7%, Time=0.132s
+[2026-04-09 23:46:59] [INFO] MobileNetV3 Prediction: Class=1, Confidence=52.4%, Time=0.124s
+[2026-04-09 23:47:08] [INFO] MobileNetV3 Prediction: Class=2, Confidence=74.8%, Time=0.125s
+[2026-04-09 23:47:10] [INFO] MobileNetV3 Prediction: Class=2, Confidence=74.8%, Time=0.123s
+[2026-04-09 23:47:10] [INFO] MobileNetV3 Prediction: Class=2, Confidence=74.8%, Time=0.146s
+[2026-04-09 23:47:26] [INFO] MobileNetV3 Prediction: Class=2, Confidence=67.8%, Time=0.124s
+[2026-04-09 23:47:42] [INFO] MobileNetV3 Prediction: Class=2, Confidence=47.9%, Time=0.136s
+[2026-04-09 23:53:13] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Documents/old_project/models/densenet121_model.tflite
+[2026-04-09 23:53:13] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-04-09 23:53:13] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-04-09 23:53:13] [INFO] Model size: 7.35 MB
+[2026-04-09 23:53:13] [INFO] Model load time: 0.04 seconds
+[2026-04-09 23:53:22] [INFO] MobileNetV3 Prediction: Class=2, Confidence=74.7%, Time=0.131s
+[2026-04-09 23:56:03] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Documents/old_project/models/densenet121_model.tflite
+[2026-04-09 23:56:03] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-04-09 23:56:03] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-04-09 23:56:03] [INFO] Model size: 7.35 MB
+[2026-04-09 23:56:03] [INFO] Model load time: 0.05 seconds
+[2026-04-09 23:57:51] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Documents/old_project/models/densenet121_model.tflite
+[2026-04-09 23:57:51] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-04-09 23:57:51] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-04-09 23:57:51] [INFO] Model size: 7.35 MB
+[2026-04-09 23:57:51] [INFO] Model load time: 0.04 seconds
+[2026-04-09 23:58:00] [INFO] MobileNetV3 Prediction: Class=2, Confidence=47.9%, Time=0.129s
+[2026-04-09 23:59:18] [INFO] MobileNetV3 Prediction: Class=1, Confidence=52.4%, Time=0.129s
+[2026-04-09 23:59:22] [INFO] MobileNetV3 Prediction: Class=1, Confidence=52.4%, Time=0.129s
+[2026-04-09 23:59:31] [INFO] MobileNetV3 Prediction: Class=2, Confidence=74.8%, Time=0.130s
+[2026-04-09 23:59:38] [INFO] MobileNetV3 Prediction: Class=2, Confidence=74.7%, Time=0.136s
+[2026-04-09 23:59:46] [INFO] MobileNetV3 Prediction: Class=2, Confidence=74.8%, Time=0.128s
+[2026-04-09 23:59:51] [INFO] MobileNetV3 Prediction: Class=2, Confidence=67.8%, Time=0.125s
+[2026-06-06 10:59:39] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Projects/AI_Plant_Health_Analyzer/models/densenet121_model.tflite
+[2026-06-06 10:59:39] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-06-06 10:59:39] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-06-06 10:59:39] [INFO] Model size: 7.35 MB
+[2026-06-06 10:59:39] [INFO] Model load time: 0.12 seconds
+[2026-06-06 11:01:00] [INFO] MobileNetV3 Prediction: Class=2, Confidence=74.7%, Time=0.137s
+[2026-06-06 11:08:24] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Projects/AI_Plant_Health_Analyzer/models/densenet121_model.tflite
+[2026-06-06 11:08:24] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-06-06 11:08:24] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-06-06 11:08:24] [INFO] Model size: 7.35 MB
+[2026-06-06 11:08:24] [INFO] Model load time: 0.05 seconds
+[2026-06-06 11:11:36] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Projects/AI_Plant_Health_Analyzer/models/densenet121_model.tflite
+[2026-06-06 11:11:36] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-06-06 11:11:36] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-06-06 11:11:36] [INFO] Model size: 7.35 MB
+[2026-06-06 11:11:36] [INFO] Model load time: 0.04 seconds
+[2026-06-06 11:13:06] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Projects/AI_Plant_Health_Analyzer/models/densenet121_model.tflite
+[2026-06-06 11:13:07] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-06-06 11:13:07] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-06-06 11:13:07] [INFO] Model size: 7.35 MB
+[2026-06-06 11:13:07] [INFO] Model load time: 0.07 seconds
+[2026-06-06 11:13:36] [INFO] MobileNetV3 Prediction: Class=2, Confidence=67.8%, Time=0.141s
+[2026-06-06 17:11:59] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Projects/AI_Plant_Health_Analyzer/models/densenet121_model.tflite
+[2026-06-06 17:11:59] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-06-06 17:11:59] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-06-06 17:11:59] [INFO] Model size: 7.35 MB
+[2026-06-06 17:11:59] [INFO] Model load time: 0.17 seconds
+[2026-06-06 17:12:30] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Projects/AI_Plant_Health_Analyzer/models/densenet121_model.tflite
+[2026-06-06 17:12:30] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-06-06 17:12:30] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-06-06 17:12:30] [INFO] Model size: 7.35 MB
+[2026-06-06 17:12:30] [INFO] Model load time: 0.04 seconds
+[2026-06-06 17:23:26] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Projects/AI_Plant_Health_Analyzer/models/densenet121_model.tflite
+[2026-06-06 17:23:26] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-06-06 17:23:26] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-06-06 17:23:26] [INFO] Model size: 7.35 MB
+[2026-06-06 17:23:26] [INFO] Model load time: 0.07 seconds
+[2026-06-06 17:23:43] [INFO] MobileNetV3 Prediction: Class=0, Confidence=41.5%, Time=0.145s
+[2026-06-06 17:24:06] [INFO] MobileNetV3 Prediction: Class=2, Confidence=78.5%, Time=0.141s
+[2026-06-06 17:41:24] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Projects/AI_Plant_Health_Analyzer/models/densenet121_model.tflite
+[2026-06-06 17:41:24] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-06-06 17:41:24] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-06-06 17:41:24] [INFO] Model size: 7.35 MB
+[2026-06-06 17:41:24] [INFO] Model load time: 0.06 seconds
+[2026-06-06 19:55:46] [INFO] Loading MobileNetV3-Small model from: /home/nightcipher/Projects/AI_Plant_Health_Analyzer/models/densenet121_model.tflite
+[2026-06-06 19:55:46] [INFO] Input shape: [  1 224 224   3], dtype: <class 'numpy.float32'>
+[2026-06-06 19:55:46] [INFO] Output shape: [1 3], dtype: <class 'numpy.float32'>
+[2026-06-06 19:55:46] [INFO] Model size: 7.35 MB
+[2026-06-06 19:55:46] [INFO] Model load time: 0.19 seconds
+[2026-06-06 19:58:20] [INFO] MobileNetV3 Prediction: Class=2, Confidence=58.5%, Time=0.188s
+[2026-06-06 20:09:02] [INFO] Loading YOLO model from: /home/nightcipher/Projects/AI_Plant_Health_Analyzer/models/best.pt
+[2026-06-06 20:09:03] [INFO] YOLO Prediction: Class=5, Name=Healthy, Confidence=100.0%, Time=0.635s
+[2026-06-06 20:11:59] [INFO] Loading YOLO model from: /home/nightcipher/Projects/AI_Plant_Health_Analyzer/models/best.pt
+[2026-06-06 20:18:16] [INFO] Loading YOLO model from: /home/nightcipher/Projects/AI_Plant_Health_Analyzer/models/best.pt
+[2026-06-06 20:18:26] [INFO] YOLO Prediction: Class=5, Name=Healthy, Confidence=100.0%, Time=0.351s
+[2026-06-06 20:18:36] [INFO] YOLO Prediction: Class=3, Name=Die Back, Confidence=94.1%, Time=0.144s
+[2026-06-06 20:18:52] [INFO] YOLO Prediction: Class=6, Name=Powdery Mildew, Confidence=58.0%, Time=0.121s
+[2026-06-06 20:19:04] [INFO] YOLO Prediction: Class=5, Name=Healthy, Confidence=100.0%, Time=0.112s
+[2026-06-06 20:19:12] [INFO] YOLO Prediction: Class=5, Name=Healthy, Confidence=100.0%, Time=0.132s
+[2026-06-06 20:19:19] [INFO] YOLO Prediction: Class=5, Name=Healthy, Confidence=100.0%, Time=0.130s
+[2026-06-06 20:19:25] [INFO] YOLO Prediction: Class=6, Name=Powdery Mildew, Confidence=76.4%, Time=0.124s
+[2026-06-06 20:19:27] [INFO] YOLO Prediction: Class=6, Name=Powdery Mildew, Confidence=76.4%, Time=0.132s
+[2026-06-06 20:59:08] [INFO] Loading YOLO model from: /home/nightcipher/Projects/AI_Plant_Health_Analyzer/models/best.pt
+[2026-06-06 20:59:33] [INFO] YOLO Prediction: Class=5, Name=Healthy, Confidence=100.0%, Time=0.724s
+[2026-06-06 21:02:41] [INFO] Loading YOLO model from: /home/nightcipher/Projects/AI_Plant_Health_Analyzer/models/best.pt
+[2026-06-06 21:03:10] [INFO] Loading YOLO model from: /home/nightcipher/Projects/AI_Plant_Health_Analyzer/models/best.pt
+[2026-06-06 21:03:25] [INFO] YOLO Prediction: Class=5, Name=Healthy, Confidence=100.0%, Time=0.344s
+[2026-06-06 21:03:39] [INFO] YOLO Prediction: Class=5, Name=Healthy, Confidence=100.0%, Time=0.154s
+[2026-06-06 21:07:01] [INFO] Loading YOLO model from: /home/nightcipher/Projects/AI_Plant_Health_Analyzer/models/best.pt
+[2026-06-06 21:07:09] [INFO] YOLO Prediction: Class=5, Name=Healthy, Confidence=100.0%, Time=0.365s
+[2026-06-06 21:07:13] [ERROR] Grad-CAM generation error: could not broadcast input array from shape (640,640) into shape (1152,2048)
+[2026-06-06 21:07:15] [ERROR] Grad-CAM generation error: could not broadcast input array from shape (640,640) into shape (1152,2048)
+[2026-06-06 21:07:24] [INFO] YOLO Prediction: Class=5, Name=Healthy, Confidence=100.0%, Time=0.170s
+[2026-06-06 21:07:33] [INFO] YOLO Prediction: Class=3, Name=Die Back, Confidence=94.1%, Time=0.152s
+[2026-06-06 21:07:53] [INFO] YOLO Prediction: Class=6, Name=Powdery Mildew, Confidence=58.0%, Time=0.126s
+[2026-06-06 21:08:05] [INFO] YOLO Prediction: Class=5, Name=Healthy, Confidence=100.0%, Time=0.131s
+[2026-06-06 21:14:53] [INFO] Loading YOLO model from: /home/nightcipher/Projects/AI_Plant_Health_Analyzer/models/best.pt
+[2026-06-06 21:15:10] [INFO] YOLO Prediction: Class=5, Name=Healthy, Confidence=100.0%, Time=0.354s
+[2026-06-06 21:15:13] [ERROR] Grad-CAM generation error: could not broadcast input array from shape (640,640) into shape (1152,2048)
+[2026-06-06 21:15:15] [ERROR] Grad-CAM generation error: could not broadcast input array from shape (640,640) into shape (1152,2048)
+[2026-06-06 21:15:15] [ERROR] Grad-CAM generation error: could not broadcast input array from shape (640,640) into shape (1152,2048)
+[2026-06-06 21:15:17] [ERROR] Grad-CAM generation error: could not broadcast input array from shape (640,640) into shape (1152,2048)
+[2026-06-06 21:15:19] [ERROR] Grad-CAM generation error: could not broadcast input array from shape (640,640) into shape (1152,2048)
+[2026-06-06 21:15:20] [ERROR] Grad-CAM generation error: could not broadcast input array from shape (640,640) into shape (1152,2048)
+[2026-06-06 21:15:21] [ERROR] Grad-CAM generation error: could not broadcast input array from shape (640,640) into shape (1152,2048)
+[2026-06-06 21:15:22] [ERROR] Grad-CAM generation error: could not broadcast input array from shape (640,640) into shape (1152,2048)
+[2026-06-06 21:15:22] [ERROR] Grad-CAM generation error: could not broadcast input array from shape (640,640) into shape (1152,2048)
+[2026-06-06 21:15:23] [ERROR] Grad-CAM generation error: could not broadcast input array from shape (640,640) into shape (1152,2048)
+[2026-06-06 21:15:50] [INFO] Loading YOLO model from: /home/nightcipher/Projects/AI_Plant_Health_Analyzer/models/best.pt
+[2026-06-06 21:16:07] [INFO] YOLO Prediction: Class=5, Name=Healthy, Confidence=100.0%, Time=0.389s
+[2026-06-06 21:16:15] [ERROR] Grad-CAM generation error: could not broadcast input array from shape (640,640) into shape (1152,2048)
+[2026-06-06 21:17:39] [INFO] Loading YOLO model from: /home/nightcipher/Projects/AI_Plant_Health_Analyzer/models/best.pt
+[2026-06-06 21:17:49] [INFO] YOLO Prediction: Class=5, Name=Healthy, Confidence=100.0%, Time=0.352s
+[2026-06-06 21:18:02] [INFO] YOLO Prediction: Class=3, Name=Die Back, Confidence=94.1%, Time=0.155s
+[2026-06-07 16:22:57] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-07 16:23:30] [INFO] YOLO Prediction: Class=5, Name=Healthy, Confidence=100.0%, Time=0.300s
+[2026-06-07 16:24:44] [INFO] YOLO Prediction: Class=5, Name=Healthy, Confidence=99.0%, Time=0.077s
+[2026-06-07 16:30:20] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-07 16:32:32] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-07 16:32:51] [INFO] YOLO Prediction: Class=5, Name=Healthy, Confidence=100.0%, Time=0.285s
+[2026-06-07 16:33:06] [INFO] YOLO Prediction: Class=3, Name=Die Back, Confidence=94.1%, Time=0.110s
+[2026-06-07 16:34:08] [INFO] YOLO Prediction: Class=5, Name=Healthy, Confidence=99.0%, Time=0.078s
+[2026-06-07 16:34:40] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-07 16:39:11] [INFO] YOLO Prediction: Class=5, Name=Healthy, Confidence=99.0%, Time=0.363s
+[2026-06-07 16:39:34] [INFO] YOLO Prediction: Class=5, Name=Healthy, Confidence=100.0%, Time=0.078s
+[2026-06-07 16:39:44] [INFO] YOLO Prediction: Class=5, Name=Healthy, Confidence=100.0%, Time=0.094s
+[2026-06-08 02:38:03] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-08 02:39:46] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-08 05:33:59] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-08 05:37:28] [INFO] YOLO Prediction: Class=5, Name=Healthy, Confidence=100.0%, Time=0.313s
+[2026-06-08 05:40:00] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-08 05:40:18] [INFO] YOLO Prediction: Class=5, Name=Healthy, Confidence=100.0%, Time=0.377s
+[2026-06-08 06:29:07] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-08 14:39:49] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-08 14:40:06] [INFO] YOLO Prediction: Class=5, Name=Healthy, Confidence=100.0%, Time=0.344s
+[2026-06-08 14:40:26] [INFO] YOLO Prediction: Class=5, Name=Healthy, Confidence=100.0%, Time=0.078s
+[2026-06-08 18:38:43] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-08 18:39:11] [INFO] YOLO Prediction: Class=5, Name=Healthy, Confidence=100.0%, Time=0.312s
+[2026-06-08 18:39:38] [INFO] YOLO Prediction: Class=5, Name=Healthy, Confidence=100.0%, Time=0.078s
+[2026-06-09 11:53:10] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-09 11:53:57] [INFO] YOLO Prediction: Class=5, Name=Healthy, Confidence=100.0%, Time=0.567s
+[2026-06-09 13:42:14] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-09 14:37:58] [INFO] YOLO Prediction: Class=3, Name=Die Back, Confidence=94.1%, Time=0.991s
+[2026-06-09 14:43:10] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-09 14:59:22] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-09 14:59:48] [INFO] YOLO Prediction: Class=5, Name=Healthy, Confidence=100.0%, Time=0.342s
+[2026-06-09 15:33:57] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-09 15:36:50] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-09 15:46:10] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-09 15:55:39] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-09 16:06:39] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-09 16:08:45] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-09 16:10:11] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-09 16:22:04] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-09 16:26:21] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-09 16:32:18] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-09 17:31:21] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-09 17:33:53] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-10 13:08:00] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-10 13:24:26] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-10 13:32:38] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-10 13:36:41] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-10 13:39:01] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-10 13:47:30] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-10 16:34:18] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-10 16:34:33] [INFO] YOLO Prediction: Class=5, Name=Healthy, Confidence=100.0%, Time=0.378s
+[2026-06-10 16:35:20] [INFO] YOLO Prediction: Class=3, Name=Die Back, Confidence=94.1%, Time=0.090s
+[2026-06-10 16:54:38] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-10 17:10:42] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-10 17:11:25] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-10 17:15:15] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-11 17:27:57] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-11 17:29:31] [INFO] YOLO Prediction: Class=5, Name=Healthy, Confidence=100.0%, Time=0.345s
+[2026-06-11 17:31:05] [INFO] YOLO Prediction: Class=5, Name=Healthy, Confidence=100.0%, Time=0.063s
+[2026-06-11 17:36:02] [INFO] YOLO Prediction: Class=3, Name=Die Back, Confidence=94.1%, Time=0.243s
+[2026-06-11 17:37:48] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-11 20:34:14] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-11 20:39:26] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-11 20:41:33] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-11 20:45:33] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-11 20:50:28] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-11 20:57:02] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-11 21:14:01] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-11 22:39:11] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-12 07:00:10] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-12 10:16:00] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-12 10:19:10] [INFO] YOLO Prediction: Class=5, Name=Healthy, Confidence=100.0%, Time=0.879s
+[2026-06-12 10:19:21] [INFO] YOLO Prediction: Class=3, Name=Die Back, Confidence=94.1%, Time=0.110s
+[2026-06-12 10:25:38] [INFO] YOLO Prediction: Class=5, Name=Healthy, Confidence=100.0%, Time=0.158s
+[2026-06-12 10:38:59] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-12 10:57:51] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-12 11:08:02] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-12 11:13:17] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-12 11:13:56] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-12 11:14:44] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-12 11:48:54] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
+[2026-06-12 15:32:30] [INFO] Loading YOLO model from: C:\Users\LAPTOP SOLUTION\Desktop\AI_Plant_Health_Analyzer_V2.0\models\best.pt
